@@ -17,7 +17,7 @@ Each number means one color.
 A switch picks the color for each number.
 Loops draw the squares one by one.
 The program also counts the squares of each color.
-## How to Build
-    g++ lollipop.cpp -o lollipop.exe -lraylib -lopengl32 -lgdi32 -lwinmm -static
+    
 ## How to Run
-    ./lollipop
+    x86_64-w64-mingw32-g++ lollipop.cpp -o lollipop.exe -I raylib/src -L raylib/src -lraylib -lopengl32 -lgdi32 -lwinmm -static
+    ./lollipop.exe
